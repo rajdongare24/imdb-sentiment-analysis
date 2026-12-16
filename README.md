@@ -124,7 +124,7 @@ imdb-sentiment-analysis/
 Clone the repository:
 
 ```bash
-git clone rajdongare24/imdb-sentiment-analysis
+git clone https://github.com/rajdongare24/imdb-sentiment-analysis.git
 cd imdb-sentiment-analysis
 ```
 
