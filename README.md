@@ -107,14 +107,11 @@ imdb-sentiment-analysis/
 ├── requirements.txt
 │
 ├── notebooks/
-│   ├── scratch_transformer.ipynb
-│   └── distilbert_finetuning.ipynb
+│   ├── IMDB_Transformer.ipynb
+│   └── IMDB_DistilBert.ipynb
 │
-├── src/
-│   ├── scratch_model.py
-│   ├── distilbert_model.py
-│   ├── train.py
-│   └── evaluate.py
+├── model/
+│   └── best_imdb_transformer.pth
 │
 └── results/
     └── comparison.csv
@@ -139,8 +136,8 @@ pip install -r requirements.txt
 
 The experiments are available in the Jupyter notebooks.
 
-1. Open `notebooks/scratch_transformer.ipynb` to explore the custom Transformer implementation.
-2. Open `notebooks/distilbert_finetuning.ipynb` to explore DistilBERT fine-tuning.
+1. Open `notebooks/IMDB_Transformer.ipynb` to explore the custom Transformer implementation.
+2. Open `notebooks/IMDB_DistilBert.ipynb` to explore DistilBERT fine-tuning.
 3. Run the notebook cells to reproduce the experiments and evaluate the models.
 
 A GPU is recommended for faster training.
@@ -177,6 +174,6 @@ Through this project, I gained practical experience with:
 
 ---
 
-**Author:** Your Name
+**Author:** Raj Dongare
 
 *Built as a hands-on deep learning project to explore Transformer architectures and pretrained language models.*
