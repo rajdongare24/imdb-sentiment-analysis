@@ -156,13 +156,6 @@ Through this project, I gained practical experience with:
 - Using validation loss for checkpoint selection.
 - Comparing custom deep learning architectures with pretrained models.
 
-## Future Improvements
-
-- Experiment with different Transformer configurations.
-- Compare inference speed and model size.
-- Evaluate additional pretrained language models.
-- Explore error analysis and performance on different review lengths.
-
 ## Technologies Used
 
 - Python
