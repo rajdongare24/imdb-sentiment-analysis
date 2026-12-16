@@ -116,7 +116,7 @@ imdb-sentiment-analysis/
 │   └── best_imdb_transformer.pth
 │
 └── results/
-    └── comparison.csv
+    └── comparison.xlsx
 ```
 
 ## Installation
