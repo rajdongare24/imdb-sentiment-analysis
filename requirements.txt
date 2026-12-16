@@ -1,0 +1,9 @@
+torch
+transformers
+datasets
+safetensors
+numpy
+pandas
+scikit-learn
+tqdm
+jupyter
