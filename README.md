@@ -96,7 +96,7 @@ DistilBERT achieved higher performance across all reported evaluation metrics.
 
 The results demonstrate the advantage of fine-tuning a pretrained language model compared with training a smaller custom Transformer from scratch on the same task.
 
-Detailed results: [`results/comparison.csv`](results/comparison.xlsx)
+Detailed results: [`results/comparison.xlsx`](results/comparison.xlsx)
 
 ## Project Structure
 
