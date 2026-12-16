@@ -65,6 +65,8 @@ Implementation includes:
 | Epochs | 3 |
 | Pretrained weights | Yes |
 
+**Download/Access:** [Hugging Face Model](https://huggingface.co/rajdongare24/imdb-distilbert-sentiment)
+
 ## Dataset
 
 **IMDb Movie Reviews Dataset**
