@@ -122,7 +122,7 @@ imdb-sentiment-analysis/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone rajdongare24/imdb-sentiment-analysis
 cd imdb-sentiment-analysis
 ```
 
