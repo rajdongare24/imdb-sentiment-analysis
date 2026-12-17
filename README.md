@@ -165,7 +165,6 @@ Through this project, I gained practical experience with:
 - NumPy
 - Pandas
 - Scikit-learn
-- Matplotlib
 
 ---
 
